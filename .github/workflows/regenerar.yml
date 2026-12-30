@@ -4,8 +4,11 @@ name: Regenerar el sitio cada día
 # estático y lo deja en public/. Vercel publica ese commit solo, por la conexión Git.
 on:
   schedule:
-    # 12:00 UTC = 4:00 a.m. en California (PST) / 6:00 a.m. en Guatemala.
-    - cron: "0 12 * * *"
+    # 11:23 UTC = 3:23 a.m. en California (PST) / 5:23 a.m. en Guatemala.
+    # Cuatro intentos, uno por hora (11:23 a 14:23 UTC), porque GitHub a veces
+    # retrasa las corridas programadas varias horas o las salta: el primero que
+    # entra publica los cambios y los demás no hacen nada si el panel no cambió.
+    - cron: "23 11-14 * * *"
   workflow_dispatch: {}
 
 permissions:
