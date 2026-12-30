@@ -1,0 +1,100 @@
+{
+  "domain": "https://mariabarrera.info",
+  "convex_url": "https://tacit-marmot-772.convex.cloud",
+  "convex_query": "properties:listPublic",
+  "site_name": "Maria A. Barrera | LPT Realty",
+  "agent": {
+    "name": "Maria A. Barrera",
+    "phone": "(213) 422-5745",
+    "phone_e164": "+12134225745",
+    "whatsapp": "12134225745",
+    "email": "antonietbarrera@gmail.com",
+    "role": "REALTOR® · DRE #01971006",
+    "brokerage": "LPT Realty"
+  },
+  "default_og_image": "/assets/img/og.jpg",
+  "require_images": true,
+  "exclude_slugs": [],
+  "zone_labels": {
+    "es": {
+      "lancaster": "Lancaster",
+      "palmdale": "Palmdale",
+      "antelope_valley": "Valle del Antílope",
+      "san_fernando_valley": "Valle de San Fernando",
+      "los_angeles": "Los Ángeles",
+      "nearby": "Ciudades vecinas"
+    },
+    "en": {
+      "lancaster": "Lancaster",
+      "palmdale": "Palmdale",
+      "antelope_valley": "Antelope Valley",
+      "san_fernando_valley": "San Fernando Valley",
+      "los_angeles": "Los Angeles",
+      "nearby": "Nearby cities"
+    }
+  },
+  "labels": {
+    "es": {
+      "url_prefix": "/propiedades/",
+      "back": "Volver a propiedades",
+      "back_href": "/#propiedades",
+      "operation": {"sale": "Venta", "rent": "Alquiler"},
+      "status": {"available": "Disponible", "pending": "En negociación", "closed": "Vendida"},
+      "property_type": {"house": "Casa", "condo": "Condominio", "townhouse": "Casa adosada", "land": "Terreno", "apartment": "Apartamento"},
+      "beds_card": "hab",
+      "baths_card": "baños",
+      "facts": {
+        "type": "Tipo",
+        "bedrooms": "Habitaciones",
+        "bathrooms": "Baños",
+        "sqft": "Pies cuadrados",
+        "parking": "Estacionamientos",
+        "year": "Año de construcción"
+      },
+      "description_heading": "Descripción",
+      "features_heading": "Características destacadas",
+      "aside_title": "¿Le interesa esta propiedad?",
+      "aside_text": "Escríbame y le respondo personalmente. Puedo agendar una visita, enviarle más fotos o contarle cómo va la zona.",
+      "aside_wa": "Preguntar por WhatsApp",
+      "aside_mail": "Escribir por correo",
+      "aside_note": "También puede llamarme o escribirme directo: no hay formularios ni intermediarios.",
+      "mobile_wa": "WhatsApp",
+      "mobile_call": "Llamar",
+      "wa_text": "Hola María, me interesa la propiedad \"{title}\". ¿Podemos agendar una visita?",
+      "mail_subject": "{title}",
+      "mail_body": "Hola María, me interesa la propiedad \"{title}\".",
+      "gallery_alt_index": "{title} — {n}"
+    },
+    "en": {
+      "url_prefix": "/en/properties/",
+      "back": "Back to properties",
+      "back_href": "/en/#propiedades",
+      "operation": {"sale": "For sale", "rent": "For rent"},
+      "status": {"available": "Available", "pending": "Pending", "closed": "Sold"},
+      "property_type": {"house": "House", "condo": "Condo", "townhouse": "Townhouse", "land": "Land", "apartment": "Apartment"},
+      "beds_card": "bd",
+      "baths_card": "ba",
+      "facts": {
+        "type": "Type",
+        "bedrooms": "Bedrooms",
+        "bathrooms": "Bathrooms",
+        "sqft": "Square feet",
+        "parking": "Parking",
+        "year": "Year built"
+      },
+      "description_heading": "Description",
+      "features_heading": "Highlights",
+      "aside_title": "Interested in this property?",
+      "aside_text": "Write to me and I'll answer personally. I can schedule a showing, send more photos or tell you how the area is doing.",
+      "aside_wa": "Ask on WhatsApp",
+      "aside_mail": "Send an email",
+      "aside_note": "You can also call or email me directly. No forms, no middlemen.",
+      "mobile_wa": "WhatsApp",
+      "mobile_call": "Call",
+      "wa_text": "Hi Maria, I'm interested in \"{title}\". Can we schedule a showing?",
+      "mail_subject": "{title}",
+      "mail_body": "Hi Maria, I'm interested in \"{title}\".",
+      "gallery_alt_index": "{title} — {n}"
+    }
+  }
+}
