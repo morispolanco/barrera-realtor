@@ -45,9 +45,11 @@ estáticos; no hay nada que compilar.
 Vercel sirve la carpeta `public/` de este repositorio (ver `vercel.json`). Cuando la tarea
 programada hace un commit, Vercel detecta el cambio y publica solo.
 
-La tarea está en `.github/workflows/regenerar.yml`: corre todos los días a las **12:00 UTC**
-(4:00 a.m. en California, 6:00 a.m. en Guatemala). Se puede cambiar el `cron` o lanzarla a
-mano desde la pestaña *Actions* del repositorio (*Run workflow*).
+La tarea está en `.github/workflows/regenerar.yml`: corre todos los días a las **11:23 UTC**
+(3:23 a.m. en California, 5:23 a.m. en Guatemala), con tres intentos más, uno por hora,
+porque GitHub a veces retrasa las corridas programadas varias horas o las salta; el primero
+que entra publica y los demás no hacen nada si el panel no cambió. Se puede cambiar el
+`cron` o lanzarla a mano desde la pestaña *Actions* del repositorio (*Run workflow*).
 
 Si no hubo cambios en el panel, el trabajo termina sin commit y no se publica nada.
 
