@@ -2,8 +2,8 @@
   "pages": {
     "home": {
       "first_seen": "2026-12-29",
-      "hash": "4dc4cb1bee17efaa",
-      "lastmod": "2026-12-29"
+      "hash": "4363675de3a27ce2",
+      "lastmod": "2026-12-30"
     }
   },
   "properties": {
@@ -36,6 +36,11 @@
       "first_seen": "2026-12-05",
       "hash": "23e48692e0cf808a",
       "lastmod": "2026-12-05"
+    },
+    "prueba": {
+      "first_seen": "2026-12-30",
+      "hash": "63a1e520327b3f47",
+      "lastmod": "2026-12-30"
     },
     "residencia-construida-en-2019-en-palmdale": {
       "first_seen": "2026-12-05",
